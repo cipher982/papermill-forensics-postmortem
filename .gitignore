@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+*.npz
+*.parquet
+*.jsonl
+*.tar.gz
+*.tif
+*.tiff
+*.pdf
+.DS_Store
